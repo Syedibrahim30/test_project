@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'user_controller.dart';
+import '../controllers/user_controller.dart';
 
 class HomeScreenView extends StatelessWidget {
   HomeScreenView({super.key});

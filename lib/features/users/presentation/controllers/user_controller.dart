@@ -1,7 +1,7 @@
 import 'package:get/get.dart';
-import 'package:test_project/api_service.dart';
+import 'package:test_project/core/service/api_service.dart';
 
-import 'user_details_model.dart';
+import '../../data/models/user_details_model.dart';
 
 class UserController extends GetxController {
   final isLoading = false.obs;

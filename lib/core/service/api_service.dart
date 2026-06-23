@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 
-import 'user_details_model.dart';
+import '../../features/users/data/models/user_details_model.dart';
 
 class ApiService {
   static Future<List<UserDetailsModel>> getUsers() async {
